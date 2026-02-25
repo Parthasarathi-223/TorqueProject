@@ -33,13 +33,13 @@ This project is built with:
 ### Step 1: Clone the repository
 
 ```
-git clone https://github.com/Aravindhan1506/TorqueVerse.git
+git clone https://github.com/Parthasarathi-223/TorqueProject.git
 ```
 
 ### Step 2: Navigate to project folder
 
 ```
-cd TorqueVerse
+cd TorqueProject
 ```
 
 ### Step 3: Install dependencies
@@ -67,7 +67,7 @@ npm run dev
 
 ## 👨‍💻 Author
 
-**Aravindhan K**
+**Parthasarathi**
 
 If you like this project, give it a ⭐ on GitHub!
 
